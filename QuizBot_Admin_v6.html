@@ -371,8 +371,8 @@ tbody tr:hover td{background:rgba(255,255,255,.02);color:var(--text)}
     <h2 style="font-size:22px;font-weight:700;margin-bottom:4px">Welcome back</h2>
     <p style="font-size:13px;color:var(--text2);margin-bottom:1.5rem">Sign in to manage your Telegram quiz bot</p>
     <div class="lerr" id="lerr">❌ Invalid username or password</div>
-    <div class="lf"><label>Username</label><input type="text" id="lu" value="admin" placeholder="admin"/></div>
-    <div class="lf"><label>Password</label><input type="password" id="lp" value="admin123" placeholder="••••••••"/></div>
+    <div class="lf"><label>Username</label><input type="text" id="lu" value="" placeholder="admin"/></div>
+    <div class="lf"><label>Password</label><input type="password" id="lp" value="" placeholder="••••••••"/></div>
     <button class="lbtn" onclick="doLogin()">Sign in →</button>
     <!-- <div class="lhint">Demo: admin / admin123</div> -->
   </div>
@@ -921,7 +921,7 @@ let charts={};
 function doLogin(){
   const u=document.getElementById('lu').value.trim();
   const p=document.getElementById('lp').value;
-  if(u==='admin'&&p==='admin123')
+  if(u==='Codeiqcreater@gmail.com'&&p==='codeiq123')
   {
     document.getElementById('lerr').style.display='none';
     document.getElementById('loginPage').style.display='none';
